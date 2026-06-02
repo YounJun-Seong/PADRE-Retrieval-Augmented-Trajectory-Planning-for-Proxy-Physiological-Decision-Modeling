@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Model checkpoints & trained artifacts (do not distribute)
+checkpoints/
+bank/
+
+# Experiment results & logs (reproducible via scripts)
+results/
+logs/
+
+# Dataset (not redistributable — download WESAD separately)
+data/WESAD/
+*.pkl
+*.pt
+
+# Environment
+.env
+*.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
